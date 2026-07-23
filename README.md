@@ -45,7 +45,7 @@ Puedes descargar la versión más reciente de la aplicación desde los siguiente
 ### APK Mdiebold
 
 <p align="center">
-  <img src="./docs/qr_diebold_release.png" width="300"/>
+  <img src="./docs/qr_apk_mdiebold.png" width="300"/>
 </p>
 
 ### 📌 Nota
