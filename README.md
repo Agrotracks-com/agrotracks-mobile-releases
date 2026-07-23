@@ -19,6 +19,9 @@ Puedes descargar la versión más reciente de la aplicación desde los siguiente
 - **APK Palmarof**  
   https://github.com/Agrotracks-com/agrotracks-mobile-releases/releases/latest/download/agrotrackmobile-palmarof-release.apk
 
+- **APK Mdiebold**  
+  https://github.com/Agrotracks-com/agrotracks-mobile-releases/releases/latest/download/agrotrackmobile-mdiebold-release.apk
+
 ## 📱 QR Descargas
 
 ### APK FastAPI
@@ -37,6 +40,12 @@ Puedes descargar la versión más reciente de la aplicación desde los siguiente
 
 <p align="center">
   <img src="./docs/qr_palmarof_release.png" width="300"/>
+</p>
+
+### APK Mdiebold
+
+<p align="center">
+  <img src="./docs/qr_diebold_release.png" width="300"/>
 </p>
 
 ### 📌 Nota
